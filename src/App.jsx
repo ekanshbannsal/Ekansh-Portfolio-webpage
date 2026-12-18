@@ -653,6 +653,17 @@ export default function App() {
 
                   <div className="project-action-links">
                     <a
+                      href="https://patchguard-ai-nine.vercel.app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="link-with-arrow"
+                      style={{ marginRight: "20px" }}
+                    >
+                      <ExternalLink size={16} />
+                      <span>Launch Live Deployment</span>
+                      <ArrowUpRight size={14} />
+                    </a>
+                    <a
                       href="https://github.com/ekanshbannsal/patchguard-ai"
                       target="_blank"
                       rel="noopener noreferrer"
