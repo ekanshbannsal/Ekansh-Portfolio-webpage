@@ -611,6 +611,61 @@ export default function App() {
             </div>
 
             <div className="work-grid">
+              {/* Project 00: PatchGuard AI (Featured Full-Stack + AI) */}
+              <article className="project-card featured">
+                <div className="project-visual-frame">
+                  <div className="project-browser-bar">
+                    <div className="browser-dots">
+                      <i></i><i></i><i></i>
+                    </div>
+                    <span>github.com/ekanshbannsal/patchguard-ai</span>
+                    <ExternalLink size={12} />
+                  </div>
+                  <img
+                    src="/assets/patchguard-studio.png"
+                    alt="PatchGuard AI Pull Request Risk Triage & Change Stack Studio"
+                    className="project-preview-img"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div className="project-details">
+                  <div className="project-meta-row">
+                    <span className="project-number">00</span>
+                    <span className="mono-telemetry">AGENTIC CHANGE MANAGEMENT &amp; AI DEVTOOLS</span>
+                  </div>
+
+                  <h3 className="project-title serif-display">
+                    PatchGuard AI
+                  </h3>
+
+                  <p className="project-premise">
+                    <strong>Agentic Pull Request Review &amp; Risk Triage Studio.</strong> Inspired by CodeRabbit ($143M Series C, Aug 2026) and open-source PR-Agent, PatchGuard AI fetches live GitHub PRs or raw unified diffs, scores 5 risk dimensions, decomposes changes into architectural Change Stacks, and anchors inline security and concurrency fixes.
+                  </p>
+
+                  <div className="tech-pills-row">
+                    <span className="tech-pill">Next.js 15</span>
+                    <span className="tech-pill">TypeScript</span>
+                    <span className="tech-pill">Tailwind CSS</span>
+                    <span className="tech-pill">MongoDB</span>
+                    <span className="tech-pill">Gemini &amp; OpenAI</span>
+                  </div>
+
+                  <div className="project-action-links">
+                    <a
+                      href="https://github.com/ekanshbannsal/patchguard-ai"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="link-with-arrow"
+                    >
+                      <GithubIcon size={16} />
+                      <span>Inspect Repository on GitHub</span>
+                      <ArrowUpRight size={14} />
+                    </a>
+                  </div>
+                </div>
+              </article>
+
               {/* Project 01: ForecastGuard AI */}
               <article className="project-card featured">
                 <div className="project-visual-frame">
